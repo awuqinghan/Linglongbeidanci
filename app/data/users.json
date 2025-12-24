@@ -1,0 +1,171 @@
+{
+  "users": [
+    {
+      "username": "daming",
+      "passwordHash": "5de2b62d2bfea14b67661086c71d5bdf7ede1cb8688074f819a31f5e3fbc1dd1",
+      "salt": "24bbf16ec91c4f8a8e63ff7cd9b7dff2",
+      "mistakes": [
+        {
+          "date": "2025-12-22",
+          "words": [
+            "persist",
+            "expand",
+            "efficient",
+            "abandon",
+            "highlight",
+            "consume",
+            "retain",
+            "accurate",
+            "obvious"
+          ]
+        },
+        {
+          "date": "2025-12-24",
+          "words": [
+            "abandon",
+            "strategy",
+            "encounter",
+            "visual",
+            "benefit",
+            "improve",
+            "concise"
+          ]
+        }
+      ],
+      "review": {
+        "version": 1,
+        "targetMin": 5,
+        "targetMax": 10,
+        "fillerDesired": 2,
+        "active": {
+          "highlight": {
+            "startDate": "2025-12-22",
+            "shownCount": 2,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "persist": {
+            "startDate": "2025-12-22",
+            "shownCount": 2,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "expand": {
+            "startDate": "2025-12-22",
+            "shownCount": 2,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "efficient": {
+            "startDate": "2025-12-22",
+            "shownCount": 2,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "abandon": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "consume": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "retain": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "accurate": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "obvious": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "strategy": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "encounter": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "visual": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "benefit": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "improve": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          },
+          "concise": {
+            "startDate": "2025-12-24",
+            "shownCount": 1,
+            "lastShownDate": "2025-12-24",
+            "source": "mistake"
+          }
+        },
+        "queue": [],
+        "mastered": {}
+      }
+    },
+    {
+      "username": "xiaoming",
+      "passwordHash": "f6ec69ca40ccf2b78cbe3d70885b8adc25efe20b7a432c0f464f8df2c74c70d4",
+      "salt": "bc8c58e3badefc5ce7728a320177f873",
+      "mistakes": [
+        {
+          "date": "2025-12-19",
+          "words": [
+            "imply",
+            "expand",
+            "maintain",
+            "consistent",
+            "highlight",
+            "define",
+            "adapt",
+            "trigger",
+            "consume",
+            "concise",
+            "visual",
+            "motivate",
+            "efficient"
+          ]
+        },
+        {
+          "date": "2025-12-22",
+          "words": [
+            "frequent",
+            "consistent",
+            "encounter",
+            "routine"
+          ]
+        }
+      ]
+    }
+  ]
+}
